@@ -1,0 +1,14 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "name": "Country DB",
+      "description": "This is country DB"
+    },
+    {
+      "id": 2,
+      "name": "OS Hub",
+      "description": "This is OS HUb"
+    }
+  ]
+}
